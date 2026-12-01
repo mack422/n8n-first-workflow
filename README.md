@@ -1,6 +1,6 @@
 # n8n First Workflow: Account Health Check
 
-My first n8n automation. A form takes five numbers for a customer account and returns a Green, Yellow or Red health rating with the reasons and a recommended action.
+n8n automation for input CRM data to asses account health score. A form takes five numbers for a customer account and returns a Green, Yellow or Red health rating with the reasons and a recommended action.
 
 I built it to learn how n8n moves data between nodes. The idea comes from the daily account monitoring I do on my own book of business. See my [AI account health agent](https://github.com/mack422/ai-account-health-agent) for the larger version of the same idea.
 
