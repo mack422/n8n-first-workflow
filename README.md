@@ -1,4 +1,4 @@
-# n8n First Workflow: Account Health Check
+# n8n Account Health Workflow: Account Health Check
 
 n8n automation for input CRM data to asses account health score. A form takes five numbers for a customer account and returns a Green, Yellow or Red health rating with the reasons and a recommended action.
 
